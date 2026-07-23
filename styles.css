@@ -50,9 +50,14 @@ button { padding: .7rem 1rem; border: 0; border-radius: .7rem; color: #fff; back
 button:hover:not(:disabled), button:focus-visible:not(:disabled) { background: var(--blue-dark); }
 button:disabled { cursor: not-allowed; opacity: .5; }
 .button-secondary { color: var(--blue-dark); background: #dcecff; }
-.touch-controls { display: none; margin-top: 1rem; }
+.touch-controls { display: none; grid-template-columns: repeat(3, minmax(3rem, 1fr)); gap: .65rem; width: min(100%, 12rem); margin: 1rem auto 0; }
+.touch-controls button { width: 100%; }
+.touch-controls button[data-direction="up"] { grid-column: 2; }
+.touch-controls button[data-direction="left"] { grid-column: 1; grid-row: 2; }
+.touch-controls button[data-direction="down"] { grid-column: 2; grid-row: 2; }
+.touch-controls button[data-direction="right"] { grid-column: 3; grid-row: 2; }
 .touch-controls div { display: flex; gap: .65rem; }
 .touch-controls button { min-width: 3rem; padding: .7rem; touch-action: manipulation; }
 .site-footer { padding: 2rem 1rem; color: var(--muted); text-align: center; }
-@media (max-width: 720px) { .site-header { align-items: flex-start; flex-wrap: wrap; } .menu-toggle { display: block; margin-left: auto; } .site-nav { display: none; width: 100%; flex-direction: column; gap: .4rem; padding-top: .5rem; } .site-nav.open { display: flex; } .hero { grid-template-columns: 1fr; min-height: auto; padding: 2rem 1.5rem; } .profile-visual { max-width: 220px; } .section-heading { flex-direction: column; } .touch-controls { display: flex; } }
+@media (max-width: 720px) { .site-header { align-items: flex-start; flex-wrap: wrap; } .menu-toggle { display: block; margin-left: auto; } .site-nav { display: none; width: 100%; flex-direction: column; gap: .4rem; padding-top: .5rem; } .site-nav.open { display: flex; } .hero { grid-template-columns: 1fr; min-height: auto; padding: 2rem 1.5rem; } .profile-visual { max-width: 220px; } .section-heading { flex-direction: column; } .touch-controls { display: grid; } }
 @media (max-width: 390px) { main { width: min(100% - 1rem, 1120px); } .content-section, .game-section { padding: 1.1rem; border-radius: 1rem; } .game-actions { display: grid; grid-template-columns: 1fr 1fr; } .score-panel { width: 100%; justify-content: space-between; } }
