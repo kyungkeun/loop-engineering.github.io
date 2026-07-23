@@ -36,7 +36,7 @@ h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); }
 .game-section { border-color: #a7c9ff; background: linear-gradient(145deg, #f8fbff, #e8f1ff); }
 .info-section { margin: 1.25rem 0; padding: clamp(1.5rem, 5vw, 3rem); border: 1px solid #b7d2ff; border-radius: 1.5rem; background: rgb(255 255 255 / 95%); box-shadow: 0 18px 50px rgb(25 74 150 / 12%); }
 .data-note, .source-note { color: var(--muted); font-size: .85rem; }
-.info-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.info-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 .info-card { min-width: 0; padding: 1.25rem; border: 1px solid var(--line); border-radius: 1rem; background: #f8fbff; }
 .info-card h3 { margin: 0 0 .75rem; font-size: 1.25rem; }
 .info-list { display: grid; gap: .7rem; min-height: 7rem; margin: 0; padding-left: 1.35rem; }
