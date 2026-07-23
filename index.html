@@ -27,7 +27,7 @@
         <h1 id="hero-title">안녕하세요, <span>KK</span>입니다.</h1>
         <p class="hero-copy">새로운 가능성을 탐험하고, 재미있는 경험을 만들어가는 공간입니다.</p>
       </div>
-      <div class="profile-visual" role="img" aria-label="먼 미래의 공상과학 세계를 표현한 프로필 이미지"></div>
+      <img class="profile-visual" src="assets/future-city-2050.png" alt="2050년 미래 도시의 빌딩과 비행선, 미래형 자동차가 보이는 장면">
     </section>
 
     <section id="about" class="content-section" aria-labelledby="about-title">
@@ -69,6 +69,30 @@
         <button type="button" data-direction="left" aria-label="왼쪽으로 이동">◀</button>
         <button type="button" data-direction="down" aria-label="아래로 이동">▼</button>
         <button type="button" data-direction="right" aria-label="오른쪽으로 이동">▶</button>
+      </div>
+    </section>
+
+    <section id="info-tiles" class="info-section" aria-labelledby="info-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Live Briefing</p>
+          <h2 id="info-title">오늘의 정보</h2>
+        </div>
+        <span class="data-note">외부 데이터 연결 준비 중</span>
+      </div>
+      <div class="info-grid">
+        <article class="info-card" aria-labelledby="news-title">
+          <p class="eyebrow">NewsAPI</p>
+          <h3 id="news-title">많이 읽는 뉴스</h3>
+          <ol id="news-list" class="info-list"><li>NewsAPI 인증 설정 후 표시됩니다.</li></ol>
+          <p class="source-note">출처: NewsAPI · 실시간 연결 전</p>
+        </article>
+        <article class="info-card" aria-labelledby="market-title">
+          <p class="eyebrow">KRX</p>
+          <h3 id="market-title">시가총액 상위 종목</h3>
+          <ol id="market-list" class="info-list"><li>KRX 인증 설정 후 표시됩니다.</li></ol>
+          <p class="source-note">출처: KRX · 실시간 연결 전</p>
+        </article>
       </div>
     </section>
 
